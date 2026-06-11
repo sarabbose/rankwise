@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: #111827;
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer components {
+  .card {
+    @apply bg-white border border-line rounded-2xl shadow-soft;
+  }
+
+  .glass {
+    background: rgba(255, 255, 255, 0.72);
+    backdrop-filter: saturate(180%) blur(16px);
+    -webkit-backdrop-filter: saturate(180%) blur(16px);
+  }
+
+  .btn-primary {
+    @apply bg-accent text-white font-medium px-5 py-2.5 rounded-xl hover:bg-blue-700 transition-colors;
+  }
+
+  .btn-ghost {
+    @apply border border-line text-ink font-medium px-5 py-2.5 rounded-xl hover:bg-gray-50 transition-colors;
+  }
+}

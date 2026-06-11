@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Data & model artifacts (regenerated on first run)
+data/*.db
+data/products.csv
+models/*.joblib
+models/*.json
+
+# Node
+node_modules/
+frontend/build/
+npm-debug.log*
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
